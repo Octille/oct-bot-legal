@@ -1,64 +1,54 @@
-# Oct Bot — Privacy Policy
+# OctBot Privacy Policy
 
-**Effective date:** November 26, 2026
+_Last updated: 2 December 2026_
 
+OctBot is a Discord bot run by Octille, one person, as a hobby project. This page explains what it stores and why. There is no website, no ads, and nothing is sold or shared.
 
-This Privacy Policy describes information that Oct Bot (the “Bot”) may process when used in Discord servers. It is written for the Bot's current feature set, which includes server utilities, moderation, music, AFK, welcome and role configuration, leveling, tickets, and virtual-economy features. Please verify the technical details in this policy against the deployed version before publishing.
+## What OctBot stores
 
+OctBot only stores what it needs to run its features. All of it is tied to Discord IDs (numbers), not to your name or email.
 
-## 1. Information that may be processed
-Depending on which features a server uses, the Bot may process:
+**About you, once you use OctBot:**
+- Your **game profile**: coins, bank, items, levels and XP, quests, achievements, pets, businesses, cosmetics, cooldowns, stats, and when you were last active.
+- A **log of coin and item changes** (for example "+500 coins from /work"). It's used to fix bugs, undo exploits and keep the economy fair.
+- Your **level in each server** you chat in.
+- An **AFK note** you set yourself with /afk, until you come back.
 
-- **Discord identifiers and server configuration:** Discord user IDs, server (guild) IDs, channel IDs, role IDs, message IDs, and settings required to operate configured features.
-- **Command and interaction information:** command names, options, and information users provide to commands. The Bot may access message content when needed to detect or respond to commands, depending on its configuration and Discord permissions/intents.
-- **Moderation and utility data:** AFK status/messages, moderation command inputs, welcome settings, autorole/reaction-role configuration, and ticket configuration or ticket-related identifiers.
-- **Progress and virtual-economy data:** experience, levels, virtual balances, inventory, and other game/progression records associated with Bot features.
-- **Operational information:** error details and diagnostic information generated while the Bot runs. Whether IP addresses, request logs, or other telemetry are collected depends on hosting and service configuration.
+**About servers that use OctBot:**
+- Server settings chosen by the server's admins: channels, level-reward roles and similar.
+- Moderation records made by that server's moderators with OctBot: warnings (the reason they typed, who gave it and when) and case numbers.
+- Role panels and the role each button gives.
 
-The Bot is not intended to request sensitive personal information. Please do not send passwords, financial account details, government identifiers, or sensitive personal information to Bot commands or support channels.
+**Messages and member lists.** OctBot doesn't read the text of your messages and doesn't download servers' member lists (it doesn't ask Discord for either). It only notices *that* you sent a message, for chat XP (at most once a minute), and who you mentioned, to point out AFK members. The only text it saves is what you type into its own commands, such as warning reasons and AFK notes.
 
+**Music.** OctBot keeps the queue and recent songs in memory while it's playing in your server. Nothing about music is saved. To find and play songs, what you type in /play is sent to Spotify, YouTube and YouTube Music, SoundCloud and Deezer. Only the search words are sent, not who typed them.
 
-## 2. How information is used
-Information may be used to:
-- provide Bot commands and features;
-- store server settings and user progress so features work across sessions;
-- execute moderation, role, welcome, ticket, and utility functions requested by authorized users;
-- maintain, troubleshoot, secure, and improve the Bot;
-- investigate abuse, errors, or violations of the Terms of Service; and
-- respond to support requests.
+## Data from the original OctBot (2021–2022)
 
+The original OctBot's data was kept when the bot came back:
+- Profiles of players who were active then were converted to the new bot. Converted profiles are stored like any other profile (see above).
+- **Every other old profile is deleted 12 months after the relaunch** (26 November 2026), if its player hasn't used OctBot again by then. Until then, the profile is only kept so that it can be converted if that player comes back.
 
-## 3. Storage and retention
-The Bot may store feature configuration and user-related records in a database so features persist. Data is retained only as long as needed for the feature, operational purposes, or other legitimate requirements, subject to the actual hosting and database configuration. Data may remain in backups for a limited period after deletion from active storage.
+## Where it's stored and who can see it
 
-**Before publication, the operator should replace this general description with the actual database, retention periods, backup practices, and deletion workflow.**
+- The data is stored with MongoDB Atlas, and the bot runs on Google Cloud.
+- Backups are kept for 30 days.
+- Only the bot's owner can access the database. Other players see only what the bot shows in Discord, such as your balance, level or profile card.
 
+## How long it's kept
 
-## 4. Sharing and service providers
-We do not sell personal information. Information may be processed by Discord and infrastructure or service providers needed to run the Bot (such as database hosting, application hosting, or music-related services), subject to their own policies and configurations. Information may be disclosed where required by law or where reasonably necessary to protect the Bot, its users, or others.
+- Your profile and logs are kept while OctBot runs, so your progress isn't lost.
+- Server settings stay if the bot is removed from a server, so they're still there if it's added back.
+- You can ask for deletion at any time (below).
 
-**Confirm the deployed providers and add their names/links here before publishing.**
+## Your choices
 
+- **Delete your data:** email [octbotdiscord@gmail.com](mailto:octbotdiscord@gmail.com) with your Discord user ID. Your profile, logs and server levels will be deleted within 30 days. Warnings a server's moderators gave you belong to that server's moderation records: ask that server's staff.
+- **Server data:** a server owner can email [octbotdiscord@gmail.com](mailto:octbotdiscord@gmail.com) to have their server's settings and records deleted.
+- **Questions:** [octbotdiscord@gmail.com](mailto:octbotdiscord@gmail.com).
 
-## 5. Discord permissions and access
-The Bot operates within Discord and may receive information available through the permissions, intents, and features enabled for it. Server administrators decide whether to add the Bot and what permissions to grant. Avoid granting permissions that are not needed.
+OctBot isn't meant for anyone under the minimum age to use Discord in their country.
 
+## Changes
 
-## 6. Your choices and data requests
-You can stop using the Bot or remove it from your server. For requests to access, correct, or delete information associated with your Discord ID or server, contact the operator using the support/contact method below. We may need to verify a request and may retain some information where legally required or necessary for security, dispute resolution, or legitimate operations.
-
-
-## 7. Children's privacy
-The Bot is not directed to children and is not intended to collect personal information from children in violation of applicable law. If you believe a child has provided information inappropriately, contact the operator so the issue can be reviewed.
-
-
-## 8. Security
-Reasonable safeguards are used to help protect information, but no system, network, or storage method can be guaranteed completely secure.
-
-
-## 9. Changes to this Privacy Policy
-This Policy may be updated as the Bot changes. The revised version will be posted here with an updated effective date. Check this page periodically.
-
-
-## 10. Contact
-For privacy questions or data requests, contact the Bot operator through discord: ._.oct
+If this policy changes, the date at the top changes too. Big changes are announced in the bot.
