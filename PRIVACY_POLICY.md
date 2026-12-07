@@ -9,15 +9,17 @@ OctBot is a Discord bot run by Octille, one person, as a hobby project. This pag
 OctBot only stores what it needs to run its features. All of it is tied to Discord IDs (numbers), not to your name or email.
 
 **About you, once you use OctBot:**
-- Your **game profile**: coins, bank, items, levels and XP, quests, achievements, pets, businesses, cosmetics, cooldowns, stats, and when you were last active.
-- Your **reminder choices**: the reminder DMs you asked for (pings for a crop or a pet expedition, and the daily reminder) and, for the daily one, the local time you told it, and to work out a server's local time (the most common one among its members, never shown per person).
+- Your **game profile**: coins, bank, items, levels and XP, quests, story progress, achievements, pets, businesses, cosmetics, cooldowns, stats, and when you were last active.
+- Your **reminder choices**: the reminder DMs you asked for (pings for a crop or a pet expedition, and the daily reminder) and, for the daily one, the local time you told it. If at least 5 active members of a server set one, the most common time zone among them also decides when it's night there in the game; OctBot never shows whose it is.
 - **Votes on top.gg:** when you vote for OctBot, top.gg tells OctBot your Discord ID (and nothing else). OctBot saves when you last voted, your vote streak, how many days you voted this month and your total votes, to give the vote rewards.
 - A **log of coin and item changes** (for example "+500 coins from /work"). It's used to fix bugs, undo exploits and keep the economy fair.
 - Your **level in each server** you chat in.
 - An **AFK note** you set yourself with /afk, until you come back.
-- **Towns:** if you open `/town`, vote or donate in a server, OctBot notes when you did it in that server, to size that town's weekly project; that's deleted after 15 days. Your vote and the fact that you donated (not how much) are kept with the town until its next weekly reset. The town's best catch of the week is shown with your display name and kept until a new one replaces it.
-- **Dungeon parties and daily best runs:** when you open or join a party, your display name appears in that server's party post and its thread. The day's best dungeon run in each area of a server is shown with the player's display name and score, and deleted after two days.
-- **Likes and watering:** when you like or water a friend's showcase, OctBot stores who, whom and the day for 30 days, to apply the daily limits, and checks that you both chatted in a shared server this week (from the server levels data).
+- **Towns:** if you open `/town`, vote or donate in a server, OctBot notes when you did it in that server, to size that town's weekly project; that's deleted after 15 days. Your vote and the fact that you donated are kept with the town until its next weekly reset (how much you gave is only in your coin and item log). The town's best catch of the week is shown with your display name and kept until a new one replaces it. The busiest-town board compares towns across servers: other servers can see a town's name (once an admin has chosen one) and its donations per active member, never who gave or which server it is. Admins can take their town off it.
+- **Dungeon parties and daily best runs:** when you open or join a party, your display name appears in that server's party post and its thread. The day's best dungeon run in each area of a server is stored with the player's Discord ID and display name, shown in that server with the name and how far they got, and deleted after two days.
+- **Travelling merchant:** while the merchant is in a server, OctBot keeps which items you bought from that visit, so each can be bought once. That's cleared when the merchant leaves.
+- **Journal notes:** your profile keeps whether you've closed "What's new", which of Oct's introductions you've seen and on what day, and the last 3 wishlist items you found. Only you see them.
+- **Likes and watering:** when you like or water a friend's showcase, OctBot stores who, whom and when for 30 days, to apply the daily limits, and checks that you both chatted in a shared server this week (from the server levels data), that you've played enough, and that your Discord account isn't brand new. Your showcase shows how many likes it has, never who gave them.
 
 **About servers that use OctBot:**
 - Server settings chosen by the server's admins: channels, level-reward roles and similar.
@@ -66,7 +68,7 @@ The original OctBot's data was kept when the bot came back:
 
 ## Your choices
 
-- **Delete your data:** email [support@octbot.xyz](mailto:support@octbot.xyz) with your Discord user ID. Your profile, logs, server levels and karaoke records will be deleted within 30 days (and we can send you a copy of them first). Warnings a server's moderators gave you belong to that server's moderation records: ask that server's staff. In servers' settings histories, the changes you made are kept for those servers, but your ID and name are replaced with "Deleted user".
+- **Delete your data:** email [support@octbot.xyz](mailto:support@octbot.xyz) with your Discord user ID. Your profile, logs, server levels, karaoke records, and your town, dungeon and like records will be deleted within 30 days (and we can send you a copy of them first). Warnings a server's moderators gave you belong to that server's moderation records: ask that server's staff. In servers' settings histories, the changes you made are kept for those servers, but your ID and name are replaced with "Deleted user".
 - **Server data:** a server owner can email [support@octbot.xyz](mailto:support@octbot.xyz) to have their server's settings and records deleted, including its settings history.
 - **Questions:** [support@octbot.xyz](mailto:support@octbot.xyz).
 
