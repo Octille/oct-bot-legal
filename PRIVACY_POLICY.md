@@ -15,7 +15,7 @@ OctBot only stores what it needs to run its features. All of it is tied to Disco
 - A **log of coin and item changes** (for example "+500 coins from /work"). It's used to fix bugs, undo exploits and keep the economy fair.
 - Your **level in each server** you chat in.
 - An **AFK note** you set yourself with /afk, until you come back.
-- **Towns:** if you open `/town`, vote or donate in a server, OctBot notes the day you did it in that server (only the day, not what you chose or gave), to size that town's weekly project. It's deleted after 15 days.
+- **Towns:** if you open `/town`, vote or donate in a server, OctBot notes when you did it in that server, to size that town's weekly project; that's deleted after 15 days. Your vote and the fact that you donated (not how much) are kept with the town until its next weekly reset. The town's best catch of the week is shown with your display name and kept until a new one replaces it.
 - **Dungeon parties and daily best runs:** when you open or join a party, your display name appears in that server's party post and its thread. The day's best dungeon run in each area of a server is shown with the player's display name and score, and deleted after two days.
 - **Likes and watering:** when you like or water a friend's showcase, OctBot stores who, whom and the day for 30 days, to apply the daily limits, and checks that you both chatted in a shared server this week (from the server levels data).
 
