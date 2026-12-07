@@ -1,6 +1,6 @@
 # OctBot Privacy Policy
 
-_Last updated: 6 December 2026_
+_Last updated: 7 December 2026_
 
 OctBot is a Discord bot run by Octille, one person, as a hobby project. This page explains what it stores and why. Its website, [octbot.xyz](https://octbot.xyz), has no ads or tracking; its only cookies keep you signed in to the dashboard. OctBot never sells your data. It only shares what a feature needs to work, as described below (for example, song searches go to music services, and text read aloud goes to an outside text-to-speech service).
 
@@ -10,11 +10,14 @@ OctBot only stores what it needs to run its features. All of it is tied to Disco
 
 **About you, once you use OctBot:**
 - Your **game profile**: coins, bank, items, levels and XP, quests, achievements, pets, businesses, cosmetics, cooldowns, stats, and when you were last active.
-- Your **reminder choices**: the reminder DMs you asked for (pings for a crop or a pet expedition, and the daily reminder) and, for the daily one, the local time you told it.
+- Your **reminder choices**: the reminder DMs you asked for (pings for a crop or a pet expedition, and the daily reminder) and, for the daily one, the local time you told it, and to work out a server's local time (the most common one among its members, never shown per person).
 - **Votes on top.gg:** when you vote for OctBot, top.gg tells OctBot your Discord ID (and nothing else). OctBot saves when you last voted, your vote streak, how many days you voted this month and your total votes, to give the vote rewards.
 - A **log of coin and item changes** (for example "+500 coins from /work"). It's used to fix bugs, undo exploits and keep the economy fair.
 - Your **level in each server** you chat in.
 - An **AFK note** you set yourself with /afk, until you come back.
+- **Towns:** if you open `/town`, vote or donate in a server, OctBot notes the day you did it in that server (only the day, not what you chose or gave), to size that town's weekly project. It's deleted after 15 days.
+- **Dungeon parties and daily best runs:** when you open or join a party, your display name appears in that server's party post and its thread. The day's best dungeon run in each area of a server is shown with the player's display name and score, and deleted after two days.
+- **Likes and watering:** when you like or water a friend's showcase, OctBot stores who, whom and the day for 30 days, to apply the daily limits, and checks that you both chatted in a shared server this week (from the server levels data).
 
 **About servers that use OctBot:**
 - Server settings chosen by the server's admins: channels, level-reward roles and similar.
