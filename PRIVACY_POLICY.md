@@ -1,6 +1,6 @@
 # OctBot Privacy Policy
 
-_Last updated: 8 December 2026_
+_Last updated: 9 December 2026_
 
 OctBot is a Discord bot run by Octille, one person, as a hobby project. This page explains what it stores and why. Its website, [octbot.xyz](https://octbot.xyz), has no ads or tracking; its only cookies keep you signed in to the dashboard. OctBot never sells your data. It only shares what a feature needs to work, as described below (for example, song searches go to music services, and text read aloud goes to an outside text-to-speech service).
 
@@ -11,7 +11,7 @@ OctBot only stores what it needs to run its features. All of it is tied to Disco
 **About you, once you use OctBot:**
 - Your **game profile**: coins, bank, items, levels and XP, quests, story progress, achievements, pets, businesses, cosmetics, cooldowns, stats, and when you were last active.
 - Your **reminder choices**: the reminder DMs you asked for (pings for a crop or a pet expedition, and the daily reminder) and, for the daily one, the local time you told it. If at least 5 active members of a server set one, the most common time zone among them also decides when it's night there in the game; OctBot never shows whose it is.
-- **Votes on top.gg:** when you vote for OctBot, top.gg tells OctBot your Discord ID (and nothing else). OctBot saves when you last voted, your vote streak, how many days you voted this month and your total votes, to give the vote rewards.
+- **Votes on top.gg:** when you vote for OctBot, top.gg tells OctBot your Discord ID (and nothing else). OctBot saves when you last voted, your vote streak, how many days you voted this month and your total votes, to give the vote rewards. Each vote is also noted, with your Discord name, in a private channel only the bot's owner can see.
 - A **log of coin and item changes** (for example "+500 coins from /work"). It's used to fix bugs, undo exploits and keep the economy fair.
 - Your **level in each server** you chat in.
 - An **AFK note** you set yourself with /afk, until you come back.
