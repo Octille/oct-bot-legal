@@ -1,6 +1,6 @@
 # OctBot Privacy Policy
 
-_Last updated: 7 December 2026_
+_Last updated: 8 December 2026_
 
 OctBot is a Discord bot run by Octille, one person, as a hobby project. This page explains what it stores and why. Its website, [octbot.xyz](https://octbot.xyz), has no ads or tracking; its only cookies keep you signed in to the dashboard. OctBot never sells your data. It only shares what a feature needs to work, as described below (for example, song searches go to music services, and text read aloud goes to an outside text-to-speech service).
 
@@ -55,7 +55,7 @@ The original OctBot's data was kept when the bot came back:
 ## Where it's stored and who can see it
 
 - The data is stored with MongoDB Atlas, and the bot runs on Google Cloud.
-- Backups are kept for 30 days.
+- Backups are kept for 30 days, on the bot's server and in private storage at Backblaze.
 - Only the bot's owner can access the database. Other players see only what the bot shows in Discord, such as your balance, level or profile card.
 
 ## How long it's kept
