@@ -1,6 +1,6 @@
 # OctBot Privacy Policy
 
-_Last updated: 9 December 2026_
+_Last updated: 12 December 2026_
 
 OctBot is a Discord bot run by Octille, one person, as a hobby project. This page explains what it stores and why. Its website, [octbot.xyz](https://octbot.xyz), has no ads or tracking; its only cookies keep you signed in to the dashboard. OctBot never sells your data. It only shares what a feature needs to work, as described below (for example, song searches go to music services, and text read aloud goes to an outside text-to-speech service).
 
@@ -64,6 +64,7 @@ The original OctBot's data was kept when the bot came back:
 - Server settings stay if the bot is removed from a server, so they're still there if it's added back.
 - Dashboard sessions are deleted 7 days after you sign in at the latest (above).
 - The settings history is deleted 180 days after each change.
+- **If you delete your Discord account,** OctBot deletes your data within about a week, the same as if you'd asked (see "Delete your data" below).
 - You can ask for deletion at any time (below).
 
 ## Your choices
